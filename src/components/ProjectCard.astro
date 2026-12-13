@@ -7,15 +7,32 @@ interface Props {
     partner?: string;
     skills?: string[];
     paper?: string;
+    code?: string;
+    demo?: string;
   };
   index: number;
   accent?: boolean;
   accentColor: string;
   partnerLabel: string;
   paperLabel: string;
+  codeLabel?: string;
+  demoLabel?: string;
 }
 
-const { project, index, accent = false, accentColor, partnerLabel, paperLabel } = Astro.props;
+const {
+  project,
+  index,
+  accent = false,
+  accentColor,
+  partnerLabel,
+  paperLabel,
+  codeLabel = "Code",
+  demoLabel = "Demo",
+} = Astro.props;
+const outlineLinks = [
+  project.code && { href: project.code, label: codeLabel },
+  project.demo && { href: project.demo, label: demoLabel },
+].filter(Boolean) as { href: string; label: string }[];
 ---
 
 <div
@@ -80,6 +97,23 @@ const { project, index, accent = false, accentColor, partnerLabel, paperLabel } 
           {paperLabel}
         </a>
       )}
+      {outlineLinks.map((link) => (
+        <a
+          href={link.href}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm font-semibold border transition-colors hover:bg-gray-50 dark:hover:bg-slate-800"
+          style={`border-color: ${accentColor}; color: ${accentColor}`}
+        >
+          <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+            <path d="M12 6h-6a2 2 0 0 0 -2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-6" />
+            <path d="M11 13l9 -9" />
+            <path d="M15 4h5v5" />
+          </svg>
+          {link.label}
+        </a>
+      ))}
       {project.skills?.map((skill) => (
         <span class="px-2.5 sm:px-3 py-1 sm:py-1.5 bg-gray-900 dark:bg-slate-700 text-white dark:text-gray-200 rounded-md sm:rounded-lg text-xs sm:text-sm font-medium">
           {skill}

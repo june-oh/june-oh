@@ -56,6 +56,27 @@ export const siteConfig = {
       paper: "https://aclanthology.org/2026.findings-eacl.112/",
     },
     {
+      name: "transcribe2-streaming: Training-Free Streaming ASR for Cohere Transcribe 2",
+      description:
+        "Turned the offline Cohere Transcribe 2 into a streaming recognizer without changing its weights: re-decoding with AlignAtt cross-attention stopping, end-of-input silence padding, and alignment-head selection. Korean FLEURS: 2.14% CER at 0.26 s delay (offline 1.44%). English FLEURS: 7.02% WER at 0.69 s. Released as a pip package with a browser demo and Colab.",
+      partner: "Open Source",
+      period: "Dec 2026",
+      skills: ["PyTorch", "Streaming ASR", "AlignAtt", "Cohere Transcribe 2"],
+      featured: true,
+      code: "https://github.com/june-oh/transcribe2-streaming",
+      demo: "https://huggingface.co/spaces/JuneOh/transcribe2-streaming",
+    },
+    {
+      name: "Live Dictation: Local Streaming Dictation Plugin for Paseo",
+      description:
+        "Paseo plugin built on transcribe2-streaming: words stream into a coding agent's prompt while the user is still speaking. Runs entirely on the user's machine (GPU or CPU); the 0.9 GB Nano model keeps up in real time on a desktop CPU. 14 languages with automatic detection; English and Korean tested.",
+      partner: "Open Source",
+      period: "Dec 2026",
+      skills: ["TypeScript", "Python", "Streaming ASR", "Paseo Plugin SDK"],
+      featured: true,
+      code: "https://github.com/june-oh/paseo-live-dictation",
+    },
+    {
       name: "End-to-End Korean ASR",
       description:
         "Developed universal Korean ASR using hybrid FastConformer RNNT+CTC. Implemented cache-aware streaming for low-latency inference and context biasing for gaming domain vocabulary.",

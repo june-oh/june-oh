@@ -38,6 +38,27 @@ export const siteConfig = {
       paper: "https://aclanthology.org/2026.findings-eacl.112/",
     },
     {
+      name: "transcribe2-streaming: Cohere Transcribe 2 학습 없는 스트리밍 추론",
+      description:
+        "오프라인 모델인 Cohere Transcribe 2를 가중치 변경 없이 스트리밍 인식기로 전환. 누적 오디오 재디코딩, AlignAtt 크로스 어텐션 기반 확정, 입력 끝 무음 패딩, 정렬 헤드 선택 적용. FLEURS 한국어 0.26초 지연에서 CER 2.14% (오프라인 1.44%), 영어 0.69초에서 WER 7.02%. pip 패키지와 브라우저 데모, Colab 공개.",
+      partner: "오픈소스",
+      period: "2026.12",
+      skills: ["PyTorch", "Streaming ASR", "AlignAtt", "Cohere Transcribe 2"],
+      featured: true,
+      code: "https://github.com/june-oh/transcribe2-streaming",
+      demo: "https://huggingface.co/spaces/JuneOh/transcribe2-streaming",
+    },
+    {
+      name: "Live Dictation: Paseo용 로컬 실시간 받아쓰기 플러그인",
+      description:
+        "transcribe2-streaming 기반 Paseo 플러그인. 말하는 동안 단어가 코딩 에이전트 입력창에 바로 입력됨. 모든 처리를 사용자 PC(GPU 또는 CPU)에서 수행하며, 0.9GB Nano 모델은 GPU 없는 데스크톱 CPU에서도 실시간 처리. 14개 언어 자동 감지, 한국어·영어 테스트 완료.",
+      partner: "오픈소스",
+      period: "2026.12",
+      skills: ["TypeScript", "Python", "Streaming ASR", "Paseo Plugin SDK"],
+      featured: true,
+      code: "https://github.com/june-oh/paseo-live-dictation",
+    },
+    {
       name: "End-to-End 한국어 음성인식 프로젝트",
       description:
         "Hybrid FastConformer RNNT+CTC 기반 범용 한국어 ASR 시스템 개발. Cache-aware 스트리밍 저지연 추론 구현. 게임 도메인 어휘 컨텍스트 바이어싱 적용으로 인식 성능 향상.",
