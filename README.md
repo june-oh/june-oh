@@ -1,3 +1,5 @@
+<img src="assets/readme/banner.jpg" alt="Pixel-art banner: Junseok Oh with family at graduation" width="100%">
+
 ## 👋 Hi there! I'm **Junseok Oh (오준석)** aka **june-oh** or **RiceBerry**
 
 💼 **Pro, AI Development Part, AX/PI Center** @ **Samsung Fire & Marine Insurance**<br>
