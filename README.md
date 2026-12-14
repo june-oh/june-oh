@@ -42,12 +42,6 @@
 
 Full list (journals, conferences, Korean papers): [portfolio](https://june-oh.github.io/june-oh/#publications) · [Google Scholar](https://scholar.google.com/citations?user=OuyXbuIAAAAJ)
 
-------|-------|-------|
-| 2026 | [**HiTCA**: Fusing Hierarchical Text and Contextual Audio for Accurate VCR](https://doi.org/10.1186/s13636-026-00481-2) | Journal on Audio, Speech, and Music Processing, article 41 |
-| 2026 | [**Retention-Preserving Gradient Projection** for Rehearsal-Free Continual ASR](https://www.isca-archive.org/interspeech_2026/ma26d_interspeech.html) | Interspeech 2026, pp. 6599–6603 |
-| 2026 | **Adapter-Only Bridging** of Frozen Speech Encoder & LLM | PAKDD 2026, LNCS vol. 16600 *(Oral)* |
-| 2026 | **SEAM**: Bridging Temporal-Semantic Gap for Speech-LLM | EACL Findings |
-
 ---
 
 ### 💻 Tech Stack
