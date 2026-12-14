@@ -116,7 +116,7 @@ export const siteConfig = {
       description:
         "AI framework for dysarthria severity classification with multi-modal explanations. Implemented speech-based explainable diagnostic modules analyzing acoustic and linguistic features.",
       partner: "MSIT / IITP",
-      period: "Apr 2022 - Present",
+      period: "Apr 2022 - Sep 2026",
       skills: ["Explainable AI", "Multi-modal", "Speech Analysis"],
     },
     {
@@ -412,6 +412,7 @@ export const siteConfig = {
     "KR 10-2699607 (B1) - Corpus Construction Service Provision Server and Method (Granted: Aug 2024)",
   ],
   certificates: [
+    "NVIDIA Deep Learning Institute - Building Transformer-Based Natural Language Processing Applications (2022)",
     "NVIDIA Deep Learning Institute - Building Conversational AI Applications (2022)",
   ],
 };

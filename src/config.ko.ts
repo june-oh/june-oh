@@ -96,7 +96,7 @@ export const siteConfig = {
       description:
         "마비말장애 중증도 분류를 위한 AI 프레임워크 개발. 음향/언어 특성 분석 기반 해석 가능한 진단 모듈 구현. 대화형 멀티모달 환경에서 AI 출력과 사용자 이해 간 해석 격차 완화.",
       partner: "주관: 과학기술정보통신부/IITP",
-      period: "2022.04 - 현재",
+      period: "2022.04 - 2026.09",
       skills: ["Explainable AI", "Multi-modal", "Speech Analysis"],
     },
     {
@@ -262,6 +262,7 @@ export const siteConfig = {
     "KR 10-2699607 (B1) - 코퍼스 구축 서비스 제공 서버 및 방법 (등록: 2024.08)",
   ],
   certificates: [
+    "NVIDIA Deep Learning Institute - Building Transformer-Based Natural Language Processing Applications (2022)",
     "NVIDIA Deep Learning Institute - Building Conversational AI Applications (2022)",
   ],
 };
