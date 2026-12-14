@@ -10,6 +10,8 @@
 [![Portfolio](https://img.shields.io/badge/🌐_Portfolio-june--oh.github.io-0ea5e9?style=for-the-badge)](https://june-oh.github.io/june-oh/)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=OuyXbuIAAAAJ)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/junseokoh-riceberry)
+[![X](https://img.shields.io/badge/@JunseokOh__asr-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/JunseokOh_asr)
+[![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/june-oh)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:js1024.oh@samsung.com)
 [![Sponsor](https://img.shields.io/badge/Sponsor-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/june-oh)
 
