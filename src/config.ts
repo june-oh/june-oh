@@ -4,18 +4,20 @@ export const siteConfig = {
   // Author name patterns to highlight in publications
   authorHighlight: ["J. Oh", "오준석"],
   title: "AI Developer · Samsung Fire & Marine Insurance",
-  subtitle: "Pro, AI Development Part, AX/PI Center · Ph.D., Sogang University",
-  description: "Junseok Oh, Pro in the AI Development Part, AX/PI Center at Samsung Fire & Marine Insurance. Research in end-to-end ASR, Speech-LLM, and speech AI.",
+  subtitle: "Pro, AX Development Part, AX/PI Center · Ph.D., Sogang University",
+  description: "Junseok Oh, Pro in the AX Development Part, AX/PI Center at Samsung Fire & Marine Insurance. Research in end-to-end ASR, Speech-LLM, and speech AI.",
   accentColor: "#0ea5e9", // sky-500 for a clean, professional feel
   social: {
     email: "js1024.oh@samsung.com",
     github: "https://github.com/june-oh",
     linkedin: "https://www.linkedin.com/in/junseokoh-riceberry",
+    x: "https://x.com/JunseokOh_asr",
+    huggingface: "https://huggingface.co/june-oh",
     scholar: "https://scholar.google.com/citations?user=OuyXbuIAAAAJ",
     cv: "/june-oh/cv_en.pdf",
   },
   aboutMe:
-    "I am a Pro in the AI Development Part, AX/PI Center at Samsung Fire & Marine Insurance. My research spans end-to-end speech AI systems, from streaming Korean ASR to Speech-LLM integration and automated speaking assessment. For my Ph.D. dissertation, I developed adapter-only bridging between frozen Whisper and Gemma (PAKDD 2026, Oral), achieving 26.8% relative WER reduction on academic lecture domains with inference-time domain prompting. I received my Ph.D. from Sogang University in August 2026.",
+    "I am a Pro in the AX Development Part, AX/PI Center at Samsung Fire & Marine Insurance. My research spans end-to-end speech AI systems, from streaming Korean ASR to Speech-LLM integration and automated speaking assessment. For my Ph.D. dissertation, I developed adapter-only bridging between frozen Whisper and Gemma (PAKDD 2026, Oral), achieving 26.8% relative WER reduction on academic lecture domains with inference-time domain prompting. I received my Ph.D. from Sogang University in August 2026.",
   // Skill icons from skillicons.dev (general programming tools)
   skillIcons: ["py", "c", "pytorch", "linux", "bash", "git", "github", "gitlab", "docker", "vscode"],
   // Speech/ML specific tools (displayed as text badges)
@@ -145,8 +147,8 @@ export const siteConfig = {
   experience: [
     {
       company: "Samsung Fire & Marine Insurance",
-      title: "Pro · AI Development Part",
-      dateRange: "Present",
+      title: "Pro · AX Development Part",
+      dateRange: "Oct 2026 - Present",
       bullets: ["AX/PI Center"],
     },
     {

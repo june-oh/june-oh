@@ -2,8 +2,8 @@
 
 ## 👋 Hi there! I'm **Junseok Oh (오준석)** aka **june-oh** or **RiceBerry**
 
-💼 **Pro, AI Development Part, AX/PI Center** @ **Samsung Fire & Marine Insurance**<br>
-삼성화재 AX/PI 센터 AI 개발파트 오준석 프로<br>
+💼 **Pro, AX Development Part, AX/PI Center** @ **Samsung Fire & Marine Insurance**<br>
+삼성화재 AX/PI 센터 AX 개발파트 오준석 프로<br>
 🎓 **Ph.D. in Computer Science and Engineering (Aug 2026)** @ Sogang University, Auditory Intelligence Lab  
 🔬 Advised by Prof. Ji-Hwan Kim
 
