@@ -46,7 +46,7 @@ export const siteConfig = {
       skills: ["PyTorch", "Streaming ASR", "AlignAtt", "Cohere Transcribe 2"],
       featured: true,
       code: "https://github.com/june-oh/transcribe2-streaming",
-      demo: "https://huggingface.co/spaces/JuneOh/transcribe2-streaming",
+      demo: "https://huggingface.co/spaces/june-oh/transcribe2-streaming",
     },
     {
       name: "Live Dictation: Paseo용 로컬 실시간 받아쓰기 플러그인",
